@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-ssl_redundancy_barlowtwins)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SSL_Redundancy_BarlowTwins
 
 **Barlow Twins self-supervised pre-training of ResNet-18 on FashionLetters36 - PAI-SG SSL**
