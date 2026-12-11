@@ -1,12 +1,12 @@
-Log file     : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/logs/train_image_centernet_lab_p10_barlow200_s778_e90_20261113_133059.log
+Log file     : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/logs/train_image_centernet_lab_p10_barlow200_s778_e90_20261113_133059.log
 ================================================================
  IMAGE centernet_lab_p10_barlow200_s778_e90  |  train
 ================================================================
 Device       : cuda
 Profile      : OD-Small v1.1  seed=777  img_size=608
 Parameters   : 14,434,489
-SSL backbone : /home/minsoogo/SSL_Wave1bs/s778/runs/ssl_barlow/backbone_e200.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
-Pretrained   : /home/minsoogo/SSL_Wave1bs/s778/runs/ssl_barlow/backbone_e200.pth
+SSL backbone : ~/SSL_Wave1bs/s778/runs/ssl_barlow/backbone_e200.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
+Pretrained   : ~/SSL_Wave1bs/s778/runs/ssl_barlow/backbone_e200.pth
 Recipe       : controlled
 Train images : 4100
 Batches/epoch: 2050  (micro batch 2 x accum 4 = effective 8)
@@ -35,7 +35,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 01/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 01/90 | ████████████████████████ 2050/2050 100% | loss 17.977 | 20.3 it/s | left 00:00 | total left 2:29:59
 Epoch 01 done  loss=17.9770  time=101.1s  conf_obj=0.0710  conf_noobj=0.0376  cls_acc=3.0850
 Elapsed 0.03 h  |  ETA for remaining 89 epoch(s): 2.50 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 02/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 3.235 | 19.4 it/s | left 01:40 | total left 2:36:42
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 02/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 3.207 | 19.8 it/s | left 01:33 | total left 2:33:43
@@ -60,7 +60,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 02/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 02/90 | ████████████████████████ 2050/2050 100% | loss 2.821 | 20.4 it/s | left 00:00 | total left 2:27:40
 Epoch 02 done  loss=2.8208  time=100.7s  conf_obj=0.1164  conf_noobj=0.0110  cls_acc=3.5081
 Elapsed 0.06 h  |  ETA for remaining 88 epoch(s): 2.47 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 03/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.542 | 19.3 it/s | left 01:41 | total left 2:35:58
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 03/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.558 | 19.8 it/s | left 01:33 | total left 2:31:54
@@ -85,7 +85,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 03/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 03/90 | ████████████████████████ 2050/2050 100% | loss 2.472 | 20.3 it/s | left 00:00 | total left 2:26:45
 Epoch 03 done  loss=2.4716  time=101.2s  conf_obj=0.1486  conf_noobj=0.0070  cls_acc=3.4111
 Elapsed 0.08 h  |  ETA for remaining 87 epoch(s): 2.44 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 04/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.375 | 19.3 it/s | left 01:40 | total left 2:33:45
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 04/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.368 | 19.8 it/s | left 01:33 | total left 2:29:50
@@ -110,7 +110,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 04/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 04/90 | ████████████████████████ 2050/2050 100% | loss 2.326 | 20.3 it/s | left 00:00 | total left 2:24:48
 Epoch 04 done  loss=2.3265  time=101.1s  conf_obj=0.1633  conf_noobj=0.0053  cls_acc=3.6100
 Elapsed 0.11 h  |  ETA for remaining 86 epoch(s): 2.42 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 05/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.328 | 19.4 it/s | left 01:40 | total left 2:31:17
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 05/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.316 | 19.8 it/s | left 01:33 | total left 2:27:56
@@ -135,7 +135,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 05/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 05/90 | ████████████████████████ 2050/2050 100% | loss 2.238 | 20.4 it/s | left 00:00 | total left 2:22:29
 Epoch 05 done  loss=2.2377  time=100.6s  conf_obj=0.1692  conf_noobj=0.0045  cls_acc=3.9904
 Elapsed 0.14 h  |  ETA for remaining 85 epoch(s): 2.39 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 62.4 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 67.9 it/s | left 00:04
@@ -185,7 +185,7 @@ Z               0.0000  0.0000  0.0000  0.0000     190      18
 mean            0.0032  0.0109  0.0178  0.0426
 Inference speed incl. post-process: 143.3 img/s
 Eval curve   : epoch 5  ap50=0.0032
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 06/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.069 | 19.5 it/s | left 01:40 | total left 2:29:12
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 06/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.081 | 19.8 it/s | left 01:33 | total left 2:26:21
@@ -210,7 +210,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 06/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 06/90 | ████████████████████████ 2050/2050 100% | loss 2.015 | 20.3 it/s | left 00:00 | total left 2:21:22
 Epoch 06 done  loss=2.0154  time=101.0s  conf_obj=0.1866  conf_noobj=0.0043  cls_acc=7.7667
 Elapsed 0.17 h  |  ETA for remaining 84 epoch(s): 2.44 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 07/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.936 | 19.3 it/s | left 01:41 | total left 2:28:34
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 07/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.944 | 19.8 it/s | left 01:33 | total left 2:24:50
@@ -235,7 +235,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 07/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 07/90 | ████████████████████████ 2050/2050 100% | loss 1.877 | 20.3 it/s | left 00:00 | total left 2:19:33
 Epoch 07 done  loss=1.8774  time=100.9s  conf_obj=0.2089  conf_noobj=0.0039  cls_acc=10.3503
 Elapsed 0.20 h  |  ETA for remaining 83 epoch(s): 2.40 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 08/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.838 | 19.3 it/s | left 01:40 | total left 2:26:28
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 08/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.818 | 19.9 it/s | left 01:33 | total left 2:22:39
@@ -260,7 +260,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 08/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 08/90 | ████████████████████████ 2050/2050 100% | loss 1.785 | 20.4 it/s | left 00:00 | total left 2:17:39
 Epoch 08 done  loss=1.7854  time=100.8s  conf_obj=0.2255  conf_noobj=0.0037  cls_acc=11.9518
 Elapsed 0.23 h  |  ETA for remaining 82 epoch(s): 2.36 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 09/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.705 | 19.4 it/s | left 01:40 | total left 2:24:32
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 09/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.711 | 19.9 it/s | left 01:33 | total left 2:20:56
@@ -285,7 +285,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 09/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 09/90 | ████████████████████████ 2050/2050 100% | loss 1.658 | 20.3 it/s | left 00:00 | total left 2:16:18
 Epoch 09 done  loss=1.6578  time=101.0s  conf_obj=0.2452  conf_noobj=0.0037  cls_acc=15.4129
 Elapsed 0.26 h  |  ETA for remaining 81 epoch(s): 2.32 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 10/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.679 | 19.3 it/s | left 01:41 | total left 2:23:37
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 10/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.635 | 19.7 it/s | left 01:33 | total left 2:20:01
@@ -310,7 +310,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 10/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 10/90 | ████████████████████████ 2050/2050 100% | loss 1.556 | 20.3 it/s | left 00:00 | total left 2:14:24
 Epoch 10 done  loss=1.5564  time=100.9s  conf_obj=0.2678  conf_noobj=0.0035  cls_acc=20.0489
 Elapsed 0.29 h  |  ETA for remaining 80 epoch(s): 2.29 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.0 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.8 it/s | left 00:04
@@ -360,7 +360,7 @@ Z               0.0101  0.0207  0.0849  0.0474     190     106
 mean            0.0963  0.1194  0.0993  0.2362
 Inference speed incl. post-process: 148.3 img/s
 Eval curve   : epoch 10  ap50=0.0963
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 11/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.479 | 19.2 it/s | left 01:41 | total left 2:21:57
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 11/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.502 | 19.7 it/s | left 01:33 | total left 2:18:29
@@ -385,7 +385,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 11/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 11/90 | ████████████████████████ 2050/2050 100% | loss 1.464 | 20.3 it/s | left 00:00 | total left 2:12:58
 Epoch 11 done  loss=1.4638  time=101.0s  conf_obj=0.2909  conf_noobj=0.0034  cls_acc=25.1998
 Elapsed 0.32 h  |  ETA for remaining 79 epoch(s): 2.30 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 12/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.418 | 19.4 it/s | left 01:40 | total left 2:19:20
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 12/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.434 | 19.8 it/s | left 01:33 | total left 2:16:15
@@ -410,7 +410,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 12/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 12/90 | ████████████████████████ 2050/2050 100% | loss 1.361 | 20.3 it/s | left 00:00 | total left 2:11:09
 Epoch 12 done  loss=1.3610  time=100.9s  conf_obj=0.3133  conf_noobj=0.0032  cls_acc=29.9435
 Elapsed 0.35 h  |  ETA for remaining 78 epoch(s): 2.26 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 13/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.314 | 19.4 it/s | left 01:40 | total left 2:17:30
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 13/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.297 | 19.8 it/s | left 01:33 | total left 2:14:07
@@ -435,7 +435,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 13/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 13/90 | ████████████████████████ 2050/2050 100% | loss 1.257 | 20.3 it/s | left 00:00 | total left 2:09:31
 Epoch 13 done  loss=1.2573  time=101.0s  conf_obj=0.3402  conf_noobj=0.0032  cls_acc=38.9882
 Elapsed 0.38 h  |  ETA for remaining 77 epoch(s): 2.23 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 14/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.199 | 19.3 it/s | left 01:41 | total left 2:16:21
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 14/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.203 | 19.8 it/s | left 01:33 | total left 2:12:26
@@ -460,7 +460,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 14/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 14/90 | ████████████████████████ 2050/2050 100% | loss 1.156 | 20.3 it/s | left 00:00 | total left 2:07:38
 Epoch 14 done  loss=1.1563  time=100.8s  conf_obj=0.3672  conf_noobj=0.0033  cls_acc=45.5865
 Elapsed 0.40 h  |  ETA for remaining 76 epoch(s): 2.19 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 15/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.073 | 18.9 it/s | left 01:43 | total left 2:17:04
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 15/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.071 | 19.6 it/s | left 01:34 | total left 2:12:06
@@ -485,7 +485,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 15/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 15/90 | ████████████████████████ 2050/2050 100% | loss 1.068 | 20.3 it/s | left 00:00 | total left 2:06:15
 Epoch 15 done  loss=1.0682  time=101.1s  conf_obj=0.3894  conf_noobj=0.0032  cls_acc=51.3202
 Elapsed 0.43 h  |  ETA for remaining 75 epoch(s): 2.16 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.7 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.8 it/s | left 00:04
@@ -535,7 +535,7 @@ Z               0.5488  0.5462  0.4351  0.6526     190     285
 mean            0.3749  0.3841  0.2501  0.5439
 Inference speed incl. post-process: 148.5 img/s
 Eval curve   : epoch 15  ap50=0.3749
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 16/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.997 | 19.5 it/s | left 01:40 | total left 2:11:22
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 16/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.034 | 19.8 it/s | left 01:33 | total left 2:08:56
@@ -560,7 +560,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 16/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 16/90 | ████████████████████████ 2050/2050 100% | loss 1.002 | 20.3 it/s | left 00:00 | total left 2:04:28
 Epoch 16 done  loss=1.0019  time=101.0s  conf_obj=0.4091  conf_noobj=0.0032  cls_acc=56.8346
 Elapsed 0.47 h  |  ETA for remaining 74 epoch(s): 2.15 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 17/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.936 | 19.3 it/s | left 01:40 | total left 2:10:46
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 17/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.937 | 19.7 it/s | left 01:33 | total left 2:07:57
@@ -585,7 +585,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 17/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 17/90 | ████████████████████████ 2050/2050 100% | loss 0.926 | 20.3 it/s | left 00:00 | total left 2:02:50
 Epoch 17 done  loss=0.9258  time=101.0s  conf_obj=0.4345  conf_noobj=0.0031  cls_acc=62.9162
 Elapsed 0.49 h  |  ETA for remaining 73 epoch(s): 2.12 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 18/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.875 | 19.3 it/s | left 01:41 | total left 2:09:27
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 18/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.880 | 19.8 it/s | left 01:33 | total left 2:05:57
@@ -610,7 +610,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 18/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 18/90 | ████████████████████████ 2050/2050 100% | loss 0.874 | 20.2 it/s | left 00:00 | total left 2:01:40
 Epoch 18 done  loss=0.8736  time=101.5s  conf_obj=0.4548  conf_noobj=0.0029  cls_acc=67.2302
 Elapsed 0.52 h  |  ETA for remaining 72 epoch(s): 2.09 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 19/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.812 | 19.3 it/s | left 01:41 | total left 2:07:22
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 19/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.824 | 19.7 it/s | left 01:33 | total left 2:04:30
@@ -635,7 +635,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 19/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 19/90 | ████████████████████████ 2050/2050 100% | loss 0.810 | 20.2 it/s | left 00:00 | total left 1:59:47
 Epoch 19 done  loss=0.8096  time=101.3s  conf_obj=0.4804  conf_noobj=0.0028  cls_acc=71.9962
 Elapsed 0.55 h  |  ETA for remaining 71 epoch(s): 2.06 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 20/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.736 | 19.2 it/s | left 01:41 | total left 2:05:57
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 20/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.750 | 19.8 it/s | left 01:33 | total left 2:02:32
@@ -660,7 +660,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 20/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 20/90 | ████████████████████████ 2050/2050 100% | loss 0.735 | 20.3 it/s | left 00:00 | total left 1:57:47
 Epoch 20 done  loss=0.7350  time=101.0s  conf_obj=0.5079  conf_noobj=0.0027  cls_acc=76.5501
 Elapsed 0.58 h  |  ETA for remaining 70 epoch(s): 2.02 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.9 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.6 it/s | left 00:04
@@ -710,7 +710,7 @@ Z               0.8028  0.7937  0.5509  0.8263     190     285
 mean            0.5800  0.5739  0.3371  0.6912
 Inference speed incl. post-process: 148.3 img/s
 Eval curve   : epoch 20  ap50=0.5800
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 21/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.721 | 19.2 it/s | left 01:41 | total left 2:04:31
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 21/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.724 | 19.7 it/s | left 01:33 | total left 2:01:20
@@ -735,7 +735,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 21/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 21/90 | ████████████████████████ 2050/2050 100% | loss 0.704 | 20.3 it/s | left 00:00 | total left 1:55:55
 Epoch 21 done  loss=0.7041  time=100.8s  conf_obj=0.5271  conf_noobj=0.0028  cls_acc=78.9058
 Elapsed 0.61 h  |  ETA for remaining 69 epoch(s): 2.01 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 22/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.654 | 19.2 it/s | left 01:41 | total left 2:02:34
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 22/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.657 | 19.7 it/s | left 01:34 | total left 1:59:42
@@ -760,7 +760,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 22/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 22/90 | ████████████████████████ 2050/2050 100% | loss 0.652 | 20.3 it/s | left 00:00 | total left 1:54:29
 Epoch 22 done  loss=0.6515  time=101.1s  conf_obj=0.5525  conf_noobj=0.0027  cls_acc=82.6384
 Elapsed 0.64 h  |  ETA for remaining 68 epoch(s): 1.98 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 23/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.622 | 19.3 it/s | left 01:40 | total left 2:00:02
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 23/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.628 | 19.8 it/s | left 01:33 | total left 1:56:53
@@ -785,7 +785,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 23/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 23/90 | ████████████████████████ 2050/2050 100% | loss 0.598 | 20.4 it/s | left 00:00 | total left 1:52:27
 Epoch 23 done  loss=0.5984  time=100.8s  conf_obj=0.5800  conf_noobj=0.0026  cls_acc=85.1498
 Elapsed 0.67 h  |  ETA for remaining 67 epoch(s): 1.95 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 24/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.586 | 19.3 it/s | left 01:40 | total left 1:58:16
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 24/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.571 | 19.8 it/s | left 01:33 | total left 1:55:20
@@ -810,7 +810,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 24/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 24/90 | ████████████████████████ 2050/2050 100% | loss 0.553 | 20.3 it/s | left 00:00 | total left 1:50:50
 Epoch 24 done  loss=0.5531  time=100.8s  conf_obj=0.6053  conf_noobj=0.0025  cls_acc=88.2142
 Elapsed 0.70 h  |  ETA for remaining 66 epoch(s): 1.91 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 25/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.500 | 19.3 it/s | left 01:41 | total left 1:56:57
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 25/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.517 | 19.8 it/s | left 01:33 | total left 1:53:43
@@ -835,7 +835,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 25/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 25/90 | ████████████████████████ 2050/2050 100% | loss 0.529 | 20.3 it/s | left 00:00 | total left 1:49:16
 Epoch 25 done  loss=0.5290  time=100.9s  conf_obj=0.6264  conf_noobj=0.0024  cls_acc=89.5253
 Elapsed 0.72 h  |  ETA for remaining 65 epoch(s): 1.88 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.4 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.2 it/s | left 00:04
@@ -885,7 +885,7 @@ Z               0.8304  0.7812  0.3678  0.8789     190     454
 mean            0.6982  0.6764  0.3198  0.7801
 Inference speed incl. post-process: 148.6 img/s
 Eval curve   : epoch 25  ap50=0.6982
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 26/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.525 | 19.3 it/s | left 01:40 | total left 1:54:47
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 26/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.517 | 19.7 it/s | left 01:33 | total left 1:52:23
@@ -910,7 +910,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 26/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 26/90 | ████████████████████████ 2050/2050 100% | loss 0.487 | 20.3 it/s | left 00:00 | total left 1:47:34
 Epoch 26 done  loss=0.4871  time=100.9s  conf_obj=0.6467  conf_noobj=0.0023  cls_acc=90.8705
 Elapsed 0.76 h  |  ETA for remaining 64 epoch(s): 1.87 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 27/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.455 | 19.4 it/s | left 01:40 | total left 1:52:31
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 27/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.469 | 19.8 it/s | left 01:33 | total left 1:50:27
@@ -935,7 +935,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 27/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 27/90 | ████████████████████████ 2050/2050 100% | loss 0.478 | 20.3 it/s | left 00:00 | total left 1:45:52
 Epoch 27 done  loss=0.4779  time=100.9s  conf_obj=0.6602  conf_noobj=0.0023  cls_acc=91.5393
 Elapsed 0.79 h  |  ETA for remaining 63 epoch(s): 1.83 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 28/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.421 | 19.3 it/s | left 01:40 | total left 1:51:10
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 28/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.431 | 19.9 it/s | left 01:33 | total left 1:48:15
@@ -960,7 +960,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 28/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 28/90 | ████████████████████████ 2050/2050 100% | loss 0.444 | 20.3 it/s | left 00:00 | total left 1:44:20
 Epoch 28 done  loss=0.4438  time=101.0s  conf_obj=0.6802  conf_noobj=0.0022  cls_acc=92.7134
 Elapsed 0.81 h  |  ETA for remaining 62 epoch(s): 1.80 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 29/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.457 | 19.2 it/s | left 01:41 | total left 1:50:04
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 29/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.463 | 19.7 it/s | left 01:33 | total left 1:47:11
@@ -985,7 +985,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 29/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 29/90 | ████████████████████████ 2050/2050 100% | loss 0.428 | 20.3 it/s | left 00:00 | total left 1:42:32
 Epoch 29 done  loss=0.4277  time=100.9s  conf_obj=0.6919  conf_noobj=0.0021  cls_acc=93.4433
 Elapsed 0.84 h  |  ETA for remaining 61 epoch(s): 1.77 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 30/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.380 | 19.3 it/s | left 01:41 | total left 1:48:08
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 30/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.396 | 19.7 it/s | left 01:33 | total left 1:45:35
@@ -1010,7 +1010,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 30/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 30/90 | ████████████████████████ 2050/2050 100% | loss 0.425 | 20.3 it/s | left 00:00 | total left 1:41:02
 Epoch 30 done  loss=0.4248  time=101.1s  conf_obj=0.6995  conf_noobj=0.0020  cls_acc=93.6717
 Elapsed 0.87 h  |  ETA for remaining 60 epoch(s): 1.74 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.3 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.2 it/s | left 00:04
@@ -1060,7 +1060,7 @@ Z               0.8276  0.8017  0.6389  0.8474     190     252
 mean            0.7460  0.7241  0.4310  0.8112
 Inference speed incl. post-process: 148.8 img/s
 Eval curve   : epoch 30  ap50=0.7460
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 31/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.441 | 19.4 it/s | left 01:40 | total left 1:45:37
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 31/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.437 | 19.8 it/s | left 01:33 | total left 1:43:28
@@ -1085,7 +1085,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 31/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 31/90 | ████████████████████████ 2050/2050 100% | loss 0.399 | 20.3 it/s | left 00:00 | total left 1:39:14
 Epoch 31 done  loss=0.3994  time=101.0s  conf_obj=0.7123  conf_noobj=0.0020  cls_acc=94.3409
 Elapsed 0.90 h  |  ETA for remaining 59 epoch(s): 1.72 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 32/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.422 | 19.3 it/s | left 01:41 | total left 1:44:34
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 32/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.398 | 19.7 it/s | left 01:33 | total left 1:42:10
@@ -1110,7 +1110,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 32/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 32/90 | ████████████████████████ 2050/2050 100% | loss 0.380 | 20.3 it/s | left 00:00 | total left 1:37:41
 Epoch 32 done  loss=0.3797  time=101.1s  conf_obj=0.7241  conf_noobj=0.0020  cls_acc=95.1284
 Elapsed 0.93 h  |  ETA for remaining 58 epoch(s): 1.69 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 33/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.375 | 19.3 it/s | left 01:41 | total left 1:42:34
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 33/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.385 | 19.8 it/s | left 01:33 | total left 1:40:04
@@ -1135,7 +1135,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 33/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 33/90 | ████████████████████████ 2050/2050 100% | loss 0.375 | 20.3 it/s | left 00:00 | total left 1:35:48
 Epoch 33 done  loss=0.3750  time=100.9s  conf_obj=0.7339  conf_noobj=0.0019  cls_acc=95.0464
 Elapsed 0.96 h  |  ETA for remaining 57 epoch(s): 1.66 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 34/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.399 | 19.3 it/s | left 01:41 | total left 1:41:02
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 34/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.398 | 19.8 it/s | left 01:33 | total left 1:38:20
@@ -1160,7 +1160,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 34/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 34/90 | ████████████████████████ 2050/2050 100% | loss 0.374 | 20.2 it/s | left 00:00 | total left 1:34:33
 Epoch 34 done  loss=0.3738  time=101.4s  conf_obj=0.7351  conf_noobj=0.0019  cls_acc=94.9623
 Elapsed 0.99 h  |  ETA for remaining 56 epoch(s): 1.63 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 35/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.365 | 19.2 it/s | left 01:41 | total left 1:39:20
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 35/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.368 | 19.6 it/s | left 01:34 | total left 1:37:19
@@ -1185,7 +1185,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 35/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 35/90 | ████████████████████████ 2050/2050 100% | loss 0.354 | 20.2 it/s | left 00:00 | total left 1:32:59
 Epoch 35 done  loss=0.3536  time=101.5s  conf_obj=0.7460  conf_noobj=0.0019  cls_acc=95.8875
 Elapsed 1.02 h  |  ETA for remaining 55 epoch(s): 1.60 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.8 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.8 it/s | left 00:04
@@ -1235,7 +1235,7 @@ Z               0.8531  0.8029  0.6640  0.8737     190     250
 mean            0.7565  0.7328  0.3667  0.8195
 Inference speed incl. post-process: 148.6 img/s
 Eval curve   : epoch 35  ap50=0.7565
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 36/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.373 | 19.4 it/s | left 01:40 | total left 1:36:54
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 36/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.371 | 19.8 it/s | left 01:33 | total left 1:34:37
@@ -1260,7 +1260,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 36/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 36/90 | ████████████████████████ 2050/2050 100% | loss 0.356 | 20.3 it/s | left 00:00 | total left 1:30:49
 Epoch 36 done  loss=0.3556  time=101.0s  conf_obj=0.7476  conf_noobj=0.0018  cls_acc=95.5686
 Elapsed 1.05 h  |  ETA for remaining 54 epoch(s): 1.58 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 37/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.357 | 19.2 it/s | left 01:41 | total left 1:35:48
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 37/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.366 | 19.8 it/s | left 01:33 | total left 1:33:01
@@ -1285,7 +1285,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 37/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 37/90 | ████████████████████████ 2050/2050 100% | loss 0.342 | 20.3 it/s | left 00:00 | total left 1:29:08
 Epoch 37 done  loss=0.3416  time=101.0s  conf_obj=0.7568  conf_noobj=0.0018  cls_acc=96.1349
 Elapsed 1.08 h  |  ETA for remaining 53 epoch(s): 1.54 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 38/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.329 | 19.3 it/s | left 01:41 | total left 1:33:51
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 38/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.321 | 19.8 it/s | left 01:33 | total left 1:31:28
@@ -1310,7 +1310,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 38/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 38/90 | ████████████████████████ 2050/2050 100% | loss 0.337 | 20.3 it/s | left 00:00 | total left 1:27:29
 Epoch 38 done  loss=0.3368  time=101.0s  conf_obj=0.7616  conf_noobj=0.0017  cls_acc=96.2549
 Elapsed 1.11 h  |  ETA for remaining 52 epoch(s): 1.51 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 39/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.336 | 19.2 it/s | left 01:41 | total left 1:32:24
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 39/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.339 | 19.8 it/s | left 01:33 | total left 1:29:38
@@ -1335,7 +1335,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 39/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 39/90 | ████████████████████████ 2050/2050 100% | loss 0.337 | 20.3 it/s | left 00:00 | total left 1:25:50
 Epoch 39 done  loss=0.3368  time=101.0s  conf_obj=0.7638  conf_noobj=0.0017  cls_acc=96.2353
 Elapsed 1.13 h  |  ETA for remaining 51 epoch(s): 1.48 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 40/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.338 | 19.3 it/s | left 01:40 | total left 1:30:04
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 40/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.333 | 19.8 it/s | left 01:33 | total left 1:27:46
@@ -1360,7 +1360,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 40/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 40/90 | ████████████████████████ 2050/2050 100% | loss 0.331 | 20.3 it/s | left 00:00 | total left 1:24:09
 Epoch 40 done  loss=0.3308  time=101.0s  conf_obj=0.7658  conf_noobj=0.0017  cls_acc=96.2891
 Elapsed 1.16 h  |  ETA for remaining 50 epoch(s): 1.45 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.6 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.7 it/s | left 00:04
@@ -1410,7 +1410,7 @@ Z               0.8935  0.8753  0.4097  0.9316     190     432
 mean            0.7684  0.7475  0.4031  0.8272
 Inference speed incl. post-process: 147.9 img/s
 Eval curve   : epoch 40  ap50=0.7684
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 41/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.331 | 19.3 it/s | left 01:40 | total left 1:28:15
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 41/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.343 | 19.8 it/s | left 01:33 | total left 1:26:14
@@ -1435,7 +1435,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 41/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 41/90 | ████████████████████████ 2050/2050 100% | loss 0.321 | 20.3 it/s | left 00:00 | total left 1:22:31
 Epoch 41 done  loss=0.3210  time=101.1s  conf_obj=0.7737  conf_noobj=0.0016  cls_acc=96.4609
 Elapsed 1.20 h  |  ETA for remaining 49 epoch(s): 1.43 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 42/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.297 | 19.3 it/s | left 01:41 | total left 1:26:47
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 42/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.314 | 19.7 it/s | left 01:33 | total left 1:24:41
@@ -1460,7 +1460,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 42/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 42/90 | ████████████████████████ 2050/2050 100% | loss 0.317 | 20.2 it/s | left 00:00 | total left 1:21:05
 Epoch 42 done  loss=0.3174  time=101.4s  conf_obj=0.7748  conf_noobj=0.0016  cls_acc=96.7319
 Elapsed 1.22 h  |  ETA for remaining 48 epoch(s): 1.40 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 43/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.308 | 19.3 it/s | left 01:40 | total left 1:24:41
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 43/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.304 | 19.8 it/s | left 01:33 | total left 1:22:41
@@ -1485,7 +1485,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 43/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 43/90 | ████████████████████████ 2050/2050 100% | loss 0.308 | 20.3 it/s | left 00:00 | total left 1:19:04
 Epoch 43 done  loss=0.3080  time=101.0s  conf_obj=0.7817  conf_noobj=0.0016  cls_acc=96.7668
 Elapsed 1.25 h  |  ETA for remaining 47 epoch(s): 1.37 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 44/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.322 | 19.5 it/s | left 01:39 | total left 1:22:15
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 44/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.320 | 19.9 it/s | left 01:32 | total left 1:20:30
@@ -1510,7 +1510,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 44/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 44/90 | ████████████████████████ 2050/2050 100% | loss 0.317 | 20.3 it/s | left 00:00 | total left 1:17:25
 Epoch 44 done  loss=0.3169  time=101.0s  conf_obj=0.7764  conf_noobj=0.0014  cls_acc=96.6718
 Elapsed 1.28 h  |  ETA for remaining 46 epoch(s): 1.34 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 45/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.289 | 19.3 it/s | left 01:41 | total left 1:21:21
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 45/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.282 | 19.7 it/s | left 01:33 | total left 1:19:28
@@ -1535,7 +1535,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 45/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 45/90 | ████████████████████████ 2050/2050 100% | loss 0.306 | 20.3 it/s | left 00:00 | total left 1:15:46
 Epoch 45 done  loss=0.3057  time=101.1s  conf_obj=0.7828  conf_noobj=0.0014  cls_acc=96.8506
 Elapsed 1.31 h  |  ETA for remaining 45 epoch(s): 1.31 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.3 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.0 it/s | left 00:04
@@ -1585,7 +1585,7 @@ Z               0.8480  0.7944  0.5799  0.8789     190     288
 mean            0.7530  0.7340  0.3995  0.8149
 Inference speed incl. post-process: 148.8 img/s
 Eval curve   : epoch 45  ap50=0.7530
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 46/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.305 | 19.4 it/s | left 01:40 | total left 1:19:11
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 46/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.307 | 19.8 it/s | left 01:33 | total left 1:17:32
@@ -1610,7 +1610,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 46/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 46/90 | ████████████████████████ 2050/2050 100% | loss 0.303 | 20.3 it/s | left 00:00 | total left 1:14:00
 Epoch 46 done  loss=0.3027  time=101.0s  conf_obj=0.7868  conf_noobj=0.0014  cls_acc=96.9706
 Elapsed 1.34 h  |  ETA for remaining 44 epoch(s): 1.28 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 47/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.303 | 19.3 it/s | left 01:41 | total left 1:17:55
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 47/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.290 | 19.8 it/s | left 01:33 | total left 1:15:50
@@ -1635,7 +1635,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 47/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 47/90 | ████████████████████████ 2050/2050 100% | loss 0.300 | 20.3 it/s | left 00:00 | total left 1:12:18
 Epoch 47 done  loss=0.2996  time=101.0s  conf_obj=0.7854  conf_noobj=0.0014  cls_acc=96.9749
 Elapsed 1.37 h  |  ETA for remaining 43 epoch(s): 1.25 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 48/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.290 | 19.2 it/s | left 01:41 | total left 1:16:18
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 48/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.300 | 19.7 it/s | left 01:33 | total left 1:14:22
@@ -1660,7 +1660,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 48/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 48/90 | ████████████████████████ 2050/2050 100% | loss 0.288 | 20.3 it/s | left 00:00 | total left 1:10:43
 Epoch 48 done  loss=0.2878  time=101.1s  conf_obj=0.7936  conf_noobj=0.0014  cls_acc=97.3854
 Elapsed 1.40 h  |  ETA for remaining 42 epoch(s): 1.22 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 49/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.292 | 19.4 it/s | left 01:40 | total left 1:13:45
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 49/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.286 | 19.9 it/s | left 01:33 | total left 1:12:02
@@ -1685,7 +1685,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 49/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 49/90 | ████████████████████████ 2050/2050 100% | loss 0.293 | 20.3 it/s | left 00:00 | total left 1:09:00
 Epoch 49 done  loss=0.2931  time=101.0s  conf_obj=0.7918  conf_noobj=0.0014  cls_acc=97.1188
 Elapsed 1.43 h  |  ETA for remaining 41 epoch(s): 1.19 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 50/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.283 | 19.3 it/s | left 01:41 | total left 1:12:29
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 50/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.291 | 19.8 it/s | left 01:33 | total left 1:10:40
@@ -1710,7 +1710,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 50/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 50/90 | ████████████████████████ 2050/2050 100% | loss 0.279 | 20.3 it/s | left 00:00 | total left 1:07:24
 Epoch 50 done  loss=0.2791  time=101.2s  conf_obj=0.8020  conf_noobj=0.0015  cls_acc=97.6063
 Elapsed 1.45 h  |  ETA for remaining 40 epoch(s): 1.16 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.1 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.0 it/s | left 00:04
@@ -1760,7 +1760,7 @@ Z               0.8936  0.8899  0.6201  0.9105     190     279
 mean            0.7635  0.7420  0.4636  0.8195
 Inference speed incl. post-process: 149.0 img/s
 Eval curve   : epoch 50  ap50=0.7635
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 51/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.257 | 19.4 it/s | left 01:40 | total left 1:10:24
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 51/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.266 | 19.8 it/s | left 01:33 | total left 1:08:48
@@ -1785,7 +1785,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 51/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 51/90 | ████████████████████████ 2050/2050 100% | loss 0.271 | 20.3 it/s | left 00:00 | total left 1:05:37
 Epoch 51 done  loss=0.2713  time=101.0s  conf_obj=0.8031  conf_noobj=0.0014  cls_acc=97.5813
 Elapsed 1.49 h  |  ETA for remaining 39 epoch(s): 1.14 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 52/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.288 | 19.4 it/s | left 01:40 | total left 1:08:38
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 52/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.307 | 19.9 it/s | left 01:33 | total left 1:06:54
@@ -1810,7 +1810,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 52/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 52/90 | ████████████████████████ 2050/2050 100% | loss 0.286 | 20.3 it/s | left 00:00 | total left 1:04:00
 Epoch 52 done  loss=0.2861  time=101.1s  conf_obj=0.7970  conf_noobj=0.0013  cls_acc=97.2234
 Elapsed 1.52 h  |  ETA for remaining 38 epoch(s): 1.11 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 53/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.264 | 19.3 it/s | left 01:40 | total left 1:07:03
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 53/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.278 | 19.8 it/s | left 01:33 | total left 1:05:25
@@ -1835,7 +1835,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 53/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 53/90 | ████████████████████████ 2050/2050 100% | loss 0.272 | 20.3 it/s | left 00:00 | total left 1:02:09
 Epoch 53 done  loss=0.2719  time=100.9s  conf_obj=0.8028  conf_noobj=0.0013  cls_acc=97.6908
 Elapsed 1.54 h  |  ETA for remaining 37 epoch(s): 1.08 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 54/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.273 | 19.3 it/s | left 01:41 | total left 1:05:30
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 54/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.288 | 19.7 it/s | left 01:33 | total left 1:03:54
@@ -1860,7 +1860,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 54/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 54/90 | ████████████████████████ 2050/2050 100% | loss 0.282 | 20.3 it/s | left 00:00 | total left 1:00:42
 Epoch 54 done  loss=0.2823  time=101.2s  conf_obj=0.8002  conf_noobj=0.0013  cls_acc=97.4883
 Elapsed 1.57 h  |  ETA for remaining 36 epoch(s): 1.05 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 55/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.263 | 19.3 it/s | left 01:41 | total left 1:03:43
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 55/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.271 | 19.8 it/s | left 01:33 | total left 1:01:59
@@ -1885,7 +1885,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 55/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 55/90 | ████████████████████████ 2050/2050 100% | loss 0.271 | 20.3 it/s | left 00:00 | total left 58:52
 Epoch 55 done  loss=0.2705  time=101.0s  conf_obj=0.8044  conf_noobj=0.0013  cls_acc=97.5979
 Elapsed 1.60 h  |  ETA for remaining 35 epoch(s): 1.02 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.3 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.6 it/s | left 00:04
@@ -1935,7 +1935,7 @@ Z               0.8363  0.7964  0.4481  0.8632     190     366
 mean            0.7717  0.7449  0.3678  0.8258
 Inference speed incl. post-process: 148.5 img/s
 Eval curve   : epoch 55  ap50=0.7717
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 56/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.285 | 19.3 it/s | left 01:41 | total left 1:01:56
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 56/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.286 | 19.8 it/s | left 01:33 | total left 1:00:19
@@ -1960,7 +1960,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 56/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 56/90 | ████████████████████████ 2050/2050 100% | loss 0.282 | 20.3 it/s | left 00:00 | total left 57:15
 Epoch 56 done  loss=0.2816  time=101.1s  conf_obj=0.7969  conf_noobj=0.0013  cls_acc=97.4833
 Elapsed 1.63 h  |  ETA for remaining 34 epoch(s): 0.99 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 57/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.274 | 19.2 it/s | left 01:41 | total left 1:00:26
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 57/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.261 | 19.7 it/s | left 01:33 | total left 58:42
@@ -1985,7 +1985,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 57/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 57/90 | ████████████████████████ 2050/2050 100% | loss 0.257 | 20.3 it/s | left 00:00 | total left 55:30
 Epoch 57 done  loss=0.2572  time=101.0s  conf_obj=0.8141  conf_noobj=0.0012  cls_acc=98.0336
 Elapsed 1.66 h  |  ETA for remaining 33 epoch(s): 0.96 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 58/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.254 | 19.3 it/s | left 01:41 | total left 58:18
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 58/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.258 | 19.8 it/s | left 01:33 | total left 56:46
@@ -2010,7 +2010,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 58/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 58/90 | ████████████████████████ 2050/2050 100% | loss 0.256 | 20.4 it/s | left 00:00 | total left 53:42
 Epoch 58 done  loss=0.2562  time=100.7s  conf_obj=0.8145  conf_noobj=0.0012  cls_acc=97.9502
 Elapsed 1.69 h  |  ETA for remaining 32 epoch(s): 0.93 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 59/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.255 | 19.4 it/s | left 01:40 | total left 56:10
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 59/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.276 | 19.9 it/s | left 01:33 | total left 54:52
@@ -2035,7 +2035,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 59/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 59/90 | ████████████████████████ 2050/2050 100% | loss 0.264 | 20.3 it/s | left 00:00 | total left 52:11
 Epoch 59 done  loss=0.2637  time=101.1s  conf_obj=0.8086  conf_noobj=0.0012  cls_acc=97.8930
 Elapsed 1.72 h  |  ETA for remaining 31 epoch(s): 0.90 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 60/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.260 | 19.4 it/s | left 01:40 | total left 54:38
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 60/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.263 | 19.8 it/s | left 01:33 | total left 53:27
@@ -2060,7 +2060,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 60/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 60/90 | ████████████████████████ 2050/2050 100% | loss 0.259 | 20.3 it/s | left 00:00 | total left 50:34
 Epoch 60 done  loss=0.2591  time=101.2s  conf_obj=0.8141  conf_noobj=0.0013  cls_acc=97.9768
 Elapsed 1.75 h  |  ETA for remaining 30 epoch(s): 0.87 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.6 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.5 it/s | left 00:04
@@ -2110,7 +2110,7 @@ Z               0.8313  0.8036  0.7000  0.8474     190     230
 mean            0.7735  0.7428  0.5280  0.8280
 Inference speed incl. post-process: 149.7 img/s
 Eval curve   : epoch 60  ap50=0.7735
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 61/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.242 | 19.5 it/s | left 01:39 | total left 52:23
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 61/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.239 | 19.9 it/s | left 01:32 | total left 51:18
@@ -2135,7 +2135,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 61/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 61/90 | ████████████████████████ 2050/2050 100% | loss 0.260 | 20.4 it/s | left 00:00 | total left 48:38
 Epoch 61 done  loss=0.2605  time=100.7s  conf_obj=0.8112  conf_noobj=0.0012  cls_acc=97.9610
 Elapsed 1.78 h  |  ETA for remaining 29 epoch(s): 0.85 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 62/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.277 | 19.3 it/s | left 01:40 | total left 51:08
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 62/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.269 | 19.8 it/s | left 01:33 | total left 49:56
@@ -2160,7 +2160,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 62/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 62/90 | ████████████████████████ 2050/2050 100% | loss 0.258 | 20.3 it/s | left 00:00 | total left 47:08
 Epoch 62 done  loss=0.2580  time=101.1s  conf_obj=0.8131  conf_noobj=0.0012  cls_acc=97.9573
 Elapsed 1.81 h  |  ETA for remaining 28 epoch(s): 0.82 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 63/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.242 | 19.4 it/s | left 01:40 | total left 49:15
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 63/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.240 | 19.8 it/s | left 01:33 | total left 48:14
@@ -2185,7 +2185,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 63/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 63/90 | ████████████████████████ 2050/2050 100% | loss 0.263 | 20.3 it/s | left 00:00 | total left 45:29
 Epoch 63 done  loss=0.2629  time=101.1s  conf_obj=0.8070  conf_noobj=0.0012  cls_acc=97.8184
 Elapsed 1.84 h  |  ETA for remaining 27 epoch(s): 0.79 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 64/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.257 | 19.2 it/s | left 01:41 | total left 47:54
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 64/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.260 | 19.7 it/s | left 01:33 | total left 46:42
@@ -2210,7 +2210,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 64/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 64/90 | ████████████████████████ 2050/2050 100% | loss 0.253 | 20.3 it/s | left 00:00 | total left 43:39
 Epoch 64 done  loss=0.2534  time=100.8s  conf_obj=0.8156  conf_noobj=0.0012  cls_acc=98.0591
 Elapsed 1.86 h  |  ETA for remaining 26 epoch(s): 0.76 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 65/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.283 | 19.2 it/s | left 01:41 | total left 46:11
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 65/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.262 | 19.7 it/s | left 01:34 | total left 45:00
@@ -2235,7 +2235,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 65/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 65/90 | ████████████████████████ 2050/2050 100% | loss 0.245 | 20.3 it/s | left 00:00 | total left 42:04
 Epoch 65 done  loss=0.2453  time=101.0s  conf_obj=0.8189  conf_noobj=0.0011  cls_acc=98.2440
 Elapsed 1.89 h  |  ETA for remaining 25 epoch(s): 0.73 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.5 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.7 it/s | left 00:04
@@ -2285,7 +2285,7 @@ Z               0.8885  0.8934  0.6840  0.9000     190     250
 mean            0.7766  0.7537  0.5570  0.8293
 Inference speed incl. post-process: 148.6 img/s
 Eval curve   : epoch 65  ap50=0.7766
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 66/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.243 | 19.3 it/s | left 01:41 | total left 44:09
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 66/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.246 | 19.7 it/s | left 01:34 | total left 43:15
@@ -2310,7 +2310,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 66/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 66/90 | ████████████████████████ 2050/2050 100% | loss 0.239 | 20.3 it/s | left 00:00 | total left 40:29
 Epoch 66 done  loss=0.2392  time=101.3s  conf_obj=0.8248  conf_noobj=0.0011  cls_acc=98.2901
 Elapsed 1.93 h  |  ETA for remaining 24 epoch(s): 0.70 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 67/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.227 | 19.1 it/s | left 01:41 | total left 42:46
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 67/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.223 | 19.6 it/s | left 01:34 | total left 41:34
@@ -2335,7 +2335,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 67/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 67/90 | ████████████████████████ 2050/2050 100% | loss 0.246 | 20.2 it/s | left 00:00 | total left 38:52
 Epoch 67 done  loss=0.2456  time=101.5s  conf_obj=0.8200  conf_noobj=0.0011  cls_acc=98.0820
 Elapsed 1.95 h  |  ETA for remaining 23 epoch(s): 0.67 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 68/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.232 | 19.2 it/s | left 01:41 | total left 40:52
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 68/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.248 | 19.7 it/s | left 01:33 | total left 39:41
@@ -2360,7 +2360,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 68/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 68/90 | ████████████████████████ 2050/2050 100% | loss 0.245 | 20.3 it/s | left 00:00 | total left 37:00
 Epoch 68 done  loss=0.2451  time=101.0s  conf_obj=0.8231  conf_noobj=0.0011  cls_acc=98.1108
 Elapsed 1.98 h  |  ETA for remaining 22 epoch(s): 0.64 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 69/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.276 | 19.2 it/s | left 01:41 | total left 39:03
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 69/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.262 | 19.7 it/s | left 01:33 | total left 37:56
@@ -2385,7 +2385,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 69/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 69/90 | ████████████████████████ 2050/2050 100% | loss 0.245 | 20.3 it/s | left 00:00 | total left 35:23
 Epoch 69 done  loss=0.2447  time=101.2s  conf_obj=0.8204  conf_noobj=0.0011  cls_acc=98.0696
 Elapsed 2.01 h  |  ETA for remaining 21 epoch(s): 0.61 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 70/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.241 | 19.1 it/s | left 01:42 | total left 37:31
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 70/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.259 | 19.6 it/s | left 01:34 | total left 36:27
@@ -2410,7 +2410,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 70/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 70/90 | ████████████████████████ 2050/2050 100% | loss 0.240 | 20.3 it/s | left 00:00 | total left 33:42
 Epoch 70 done  loss=0.2399  time=101.2s  conf_obj=0.8216  conf_noobj=0.0011  cls_acc=98.2853
 Elapsed 2.04 h  |  ETA for remaining 20 epoch(s): 0.58 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.4 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 71.5 it/s | left 00:04
@@ -2460,7 +2460,7 @@ Z               0.8524  0.7933  0.4746  0.8842     190     354
 mean            0.7754  0.7522  0.5067  0.8304
 Inference speed incl. post-process: 147.8 img/s
 Eval curve   : epoch 70  ap50=0.7754
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 71/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.235 | 19.2 it/s | left 01:41 | total left 35:33
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 71/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.230 | 19.6 it/s | left 01:34 | total left 34:40
@@ -2485,7 +2485,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 71/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 71/90 | ████████████████████████ 2050/2050 100% | loss 0.236 | 20.3 it/s | left 00:00 | total left 32:00
 Epoch 71 done  loss=0.2358  time=101.2s  conf_obj=0.8253  conf_noobj=0.0011  cls_acc=98.3155
 Elapsed 2.07 h  |  ETA for remaining 19 epoch(s): 0.55 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 72/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.234 | 19.5 it/s | left 01:40 | total left 33:15
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 72/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.233 | 19.9 it/s | left 01:33 | total left 32:30
@@ -2510,7 +2510,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 72/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 72/90 | ████████████████████████ 2050/2050 100% | loss 0.234 | 20.3 it/s | left 00:00 | total left 30:17
 Epoch 72 done  loss=0.2342  time=101.0s  conf_obj=0.8268  conf_noobj=0.0011  cls_acc=98.2426
 Elapsed 2.10 h  |  ETA for remaining 18 epoch(s): 0.53 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 73/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.217 | 19.4 it/s | left 01:40 | total left 31:40
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 73/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.226 | 19.8 it/s | left 01:33 | total left 30:51
@@ -2535,7 +2535,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 73/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 73/90 | ████████████████████████ 2050/2050 100% | loss 0.237 | 20.3 it/s | left 00:00 | total left 28:38
 Epoch 73 done  loss=0.2370  time=101.1s  conf_obj=0.8228  conf_noobj=0.0010  cls_acc=98.1931
 Elapsed 2.13 h  |  ETA for remaining 17 epoch(s): 0.50 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 74/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.225 | 19.3 it/s | left 01:41 | total left 30:01
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 74/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.219 | 19.8 it/s | left 01:33 | total left 29:07
@@ -2560,7 +2560,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 74/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 74/90 | ████████████████████████ 2050/2050 100% | loss 0.232 | 20.3 it/s | left 00:00 | total left 26:53
 Epoch 74 done  loss=0.2316  time=100.9s  conf_obj=0.8258  conf_noobj=0.0010  cls_acc=98.4099
 Elapsed 2.16 h  |  ETA for remaining 16 epoch(s): 0.47 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 75/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.219 | 19.3 it/s | left 01:41 | total left 28:17
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 75/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.222 | 19.7 it/s | left 01:33 | total left 27:32
@@ -2585,7 +2585,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 75/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 75/90 | ████████████████████████ 2050/2050 100% | loss 0.228 | 20.3 it/s | left 00:00 | total left 25:12
 Epoch 75 done  loss=0.2283  time=100.9s  conf_obj=0.8319  conf_noobj=0.0010  cls_acc=98.4180
 Elapsed 2.19 h  |  ETA for remaining 15 epoch(s): 0.44 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.8 it/s | left 00:05
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.5 it/s | left 00:04
@@ -2635,7 +2635,7 @@ Z               0.8805  0.8114  0.6227  0.8947     190     273
 mean            0.7782  0.7546  0.5606  0.8314
 Inference speed incl. post-process: 149.1 img/s
 Eval curve   : epoch 75  ap50=0.7782
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 76/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.249 | 19.3 it/s | left 01:40 | total left 26:24
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 76/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.244 | 19.7 it/s | left 01:33 | total left 25:49
@@ -2660,7 +2660,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 76/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 76/90 | ████████████████████████ 2050/2050 100% | loss 0.233 | 20.3 it/s | left 00:00 | total left 23:36
 Epoch 76 done  loss=0.2332  time=101.2s  conf_obj=0.8281  conf_noobj=0.0010  cls_acc=98.3597
 Elapsed 2.22 h  |  ETA for remaining 14 epoch(s): 0.41 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 77/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.234 | 19.3 it/s | left 01:41 | total left 24:43
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 77/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.244 | 19.8 it/s | left 01:33 | total left 24:01
@@ -2685,7 +2685,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 77/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 77/90 | ████████████████████████ 2050/2050 100% | loss 0.225 | 20.3 it/s | left 00:00 | total left 21:52
 Epoch 77 done  loss=0.2254  time=101.0s  conf_obj=0.8319  conf_noobj=0.0010  cls_acc=98.4875
 Elapsed 2.25 h  |  ETA for remaining 13 epoch(s): 0.38 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 78/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.224 | 19.3 it/s | left 01:41 | total left 22:56
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 78/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.217 | 19.8 it/s | left 01:33 | total left 22:19
@@ -2710,7 +2710,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 78/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 78/90 | ████████████████████████ 2050/2050 100% | loss 0.224 | 20.3 it/s | left 00:00 | total left 20:14
 Epoch 78 done  loss=0.2236  time=101.2s  conf_obj=0.8285  conf_noobj=0.0010  cls_acc=98.5266
 Elapsed 2.28 h  |  ETA for remaining 12 epoch(s): 0.35 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 79/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.246 | 19.2 it/s | left 01:41 | total left 21:14
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 79/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.238 | 19.7 it/s | left 01:33 | total left 20:36
@@ -2735,7 +2735,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 79/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 79/90 | ████████████████████████ 2050/2050 100% | loss 0.233 | 20.3 it/s | left 00:00 | total left 18:31
 Epoch 79 done  loss=0.2330  time=101.1s  conf_obj=0.8262  conf_noobj=0.0010  cls_acc=98.1803
 Elapsed 2.30 h  |  ETA for remaining 11 epoch(s): 0.32 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 80/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.220 | 19.2 it/s | left 01:41 | total left 19:32
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 80/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.224 | 19.7 it/s | left 01:34 | total left 18:56
@@ -2760,7 +2760,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 80/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 80/90 | ████████████████████████ 2050/2050 100% | loss 0.229 | 20.3 it/s | left 00:00 | total left 16:50
 Epoch 80 done  loss=0.2289  time=101.1s  conf_obj=0.8293  conf_noobj=0.0010  cls_acc=98.1968
 Elapsed 2.33 h  |  ETA for remaining 10 epoch(s): 0.29 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.2 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.3 it/s | left 00:04
@@ -2810,7 +2810,7 @@ Z               0.8654  0.8083  0.7840  0.8789     190     213
 mean            0.7755  0.7559  0.5131  0.8293
 Inference speed incl. post-process: 149.4 img/s
 Eval curve   : epoch 80  ap50=0.7755
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 81/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.238 | 19.4 it/s | left 01:40 | total left 17:32
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 81/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.231 | 19.8 it/s | left 01:33 | total left 17:06
@@ -2835,7 +2835,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 81/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 81/90 | ████████████████████████ 2050/2050 100% | loss 0.229 | 20.2 it/s | left 00:00 | total left 15:12
 Epoch 81 done  loss=0.2293  time=101.4s  conf_obj=0.8274  conf_noobj=0.0010  cls_acc=98.2830
 Elapsed 2.37 h  |  ETA for remaining 9 epoch(s): 0.26 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 82/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.227 | 19.3 it/s | left 01:41 | total left 15:50
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 82/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.219 | 19.8 it/s | left 01:33 | total left 15:22
@@ -2860,7 +2860,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 82/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 82/90 | ████████████████████████ 2050/2050 100% | loss 0.216 | 20.3 it/s | left 00:00 | total left 13:28
 Epoch 82 done  loss=0.2155  time=101.1s  conf_obj=0.8385  conf_noobj=0.0010  cls_acc=98.7256
 Elapsed 2.39 h  |  ETA for remaining 8 epoch(s): 0.23 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 83/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.214 | 19.1 it/s | left 01:42 | total left 14:13
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 83/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.222 | 19.7 it/s | left 01:33 | total left 13:42
@@ -2885,7 +2885,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 83/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 83/90 | ████████████████████████ 2050/2050 100% | loss 0.222 | 20.2 it/s | left 00:00 | total left 11:48
 Epoch 83 done  loss=0.2220  time=101.3s  conf_obj=0.8334  conf_noobj=0.0010  cls_acc=98.4465
 Elapsed 2.42 h  |  ETA for remaining 7 epoch(s): 0.20 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 84/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.208 | 19.2 it/s | left 01:41 | total left 12:22
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 84/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.207 | 19.7 it/s | left 01:33 | total left 11:56
@@ -2910,7 +2910,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 84/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 84/90 | ████████████████████████ 2050/2050 100% | loss 0.221 | 20.3 it/s | left 00:00 | total left 10:06
 Epoch 84 done  loss=0.2206  time=101.2s  conf_obj=0.8331  conf_noobj=0.0009  cls_acc=98.6450
 Elapsed 2.45 h  |  ETA for remaining 6 epoch(s): 0.17 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 85/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.213 | 19.3 it/s | left 01:41 | total left 10:33
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 85/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.206 | 19.7 it/s | left 01:33 | total left 10:12
@@ -2935,7 +2935,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 85/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 85/90 | ████████████████████████ 2050/2050 100% | loss 0.211 | 20.3 it/s | left 00:00 | total left 08:25
 Epoch 85 done  loss=0.2113  time=101.2s  conf_obj=0.8433  conf_noobj=0.0009  cls_acc=98.7176
 Elapsed 2.48 h  |  ETA for remaining 5 epoch(s): 0.15 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.5 it/s | left 00:06
 IMAGE centernet_lab_p10_barlow200_s778_e90 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 72.3 it/s | left 00:04
@@ -2985,7 +2985,7 @@ Z               0.8750  0.8771  0.5753  0.9053     190     299
 mean            0.7881  0.7639  0.4747  0.8387
 Inference speed incl. post-process: 149.2 img/s
 Eval curve   : epoch 85  ap50=0.7881
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 86/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.219 | 19.4 it/s | left 01:40 | total left 08:43
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 86/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.207 | 19.8 it/s | left 01:33 | total left 08:27
@@ -3010,7 +3010,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 86/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 86/90 | ████████████████████████ 2050/2050 100% | loss 0.220 | 20.3 it/s | left 00:00 | total left 06:44
 Epoch 86 done  loss=0.2200  time=101.2s  conf_obj=0.8353  conf_noobj=0.0009  cls_acc=98.4759
 Elapsed 2.51 h  |  ETA for remaining 4 epoch(s): 0.12 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 87/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.220 | 19.3 it/s | left 01:41 | total left 06:59
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 87/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.219 | 19.8 it/s | left 01:33 | total left 06:44
@@ -3035,7 +3035,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 87/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 87/90 | ████████████████████████ 2050/2050 100% | loss 0.217 | 20.3 it/s | left 00:00 | total left 05:03
 Epoch 87 done  loss=0.2168  time=101.1s  conf_obj=0.8384  conf_noobj=0.0009  cls_acc=98.6563
 Elapsed 2.54 h  |  ETA for remaining 3 epoch(s): 0.09 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 88/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.226 | 19.2 it/s | left 01:41 | total left 05:15
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 88/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.220 | 19.7 it/s | left 01:33 | total left 05:01
@@ -3060,7 +3060,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 88/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 88/90 | ████████████████████████ 2050/2050 100% | loss 0.211 | 20.3 it/s | left 00:00 | total left 03:22
 Epoch 88 done  loss=0.2107  time=101.1s  conf_obj=0.8394  conf_noobj=0.0009  cls_acc=98.6706
 Elapsed 2.57 h  |  ETA for remaining 2 epoch(s): 0.06 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 89/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.205 | 19.2 it/s | left 01:41 | total left 03:28
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 89/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.198 | 19.7 it/s | left 01:33 | total left 03:17
@@ -3085,7 +3085,7 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 89/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 89/90 | ████████████████████████ 2050/2050 100% | loss 0.215 | 20.3 it/s | left 00:00 | total left 01:41
 Epoch 89 done  loss=0.2153  time=101.2s  conf_obj=0.8329  conf_noobj=0.0009  cls_acc=98.5750
 Elapsed 2.60 h  |  ETA for remaining 1 epoch(s): 0.03 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 90/90 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.218 | 19.2 it/s | left 01:41
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 90/90 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.212 | 19.8 it/s | left 01:33
@@ -3110,12 +3110,12 @@ IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 90/90 | ███████
 IMAGE centernet_lab_p10_barlow200_s778_e90 | epoch 90/90 | ████████████████████████ 2050/2050 100% | loss 0.210 | 20.3 it/s | left 00:00
 Epoch 90 done  loss=0.2101  time=101.0s  conf_obj=0.8402  conf_noobj=0.0009  cls_acc=98.7201
 Elapsed 2.62 h  |  ETA for remaining 0 epoch(s): 0.00 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_last.pth
 
 Training time: 157.4 min
 Peak VRAM    : 0.98 GB
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (14 s)
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_e090.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/checkpoints/image_centernet_lab_p10_barlow200_s778_e90_fl36_e090.pth
 ================================================================
  IMAGE centernet_lab_p10_barlow200_s778_e90  |  test evaluation after training
 ================================================================
@@ -3166,4 +3166,4 @@ Y               0.8560  0.8447  0.5408  0.9040     198     331
 Z               0.8101  0.7912  0.6285  0.8368     190     253
 mean            0.7744  0.7492  0.5327  0.8257
 Inference speed incl. post-process: 143.7 img/s
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/test_after_train_20261113_160847.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_barlow200_s778_e90/eval/test_after_train_20261113_160847.json
